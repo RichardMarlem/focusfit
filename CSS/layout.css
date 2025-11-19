@@ -435,12 +435,13 @@ footer a:hover {
     }
 
     
-    .chamada h1 {
-        font-size: 3rem;
+    .container .chamada h1 {
+        font-size: 2.8rem;
     }
 
-    .chamada h2 {
-        font-size: 1.2rem;
+    .container .chamada h2 {
+        font-size: 0.8rem;
+        font-weight: 200;
     }
 
     .chamada p {
@@ -459,8 +460,9 @@ footer a:hover {
 
     
     .planos h1 {
-        font-size: 1.8rem;
+        font-size: 1.6rem;
         margin-bottom: 2rem;
+        font-weight: 700;
     }
 
     .cardplanos {
