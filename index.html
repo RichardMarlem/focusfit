@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Fit</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+
+<body>
+    <header>
+    <img src="/assets/img/logopng.png" alt="logo">
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav class="navbar" id="nav">
+        <ul class="menu" id="menu">
+            <li><a href="#container">Home</a></li>
+            <li><a href="#planos">Planos</a></li>
+            <li><a href="#form">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+    <main>
+        <div class="container" id="container">
+            <div class="chamada">
+                <img src="/assets/img/logofocus.png" alt="">
+                <h1><Strong>Focus</Strong> Fit</h1>
+                <h2>Comece hoje a sua mundança!</h2>
+                <p>Acesse os nossos planos e serviços</p>
+                <a href="#planos">Conheça nossos planos</a>
+            </div>
+        </div>
+
+        <div class="planos" id="planos">
+            <h1>Conheça nossos Planos</h1>
+            <div class="cardplanos">
+                <div class="card">
+                    <h3>Treino personalizado</h3>
+                    <h4>a partir de R$125,00</h4>
+                    <p>Agende agora mesmo!</p>
+                    <a href="#form">Agendar</a>
+                </div>
+                <div class="card">
+                    <h3>Nutrição</h3>
+                    <h4>R$50,00</h4>
+                    <p>Agende agora mesmo!</p>
+                    <a href="#form">Agendar</a>
+                </div>
+                <div class="card">
+                    <h3>Acompanhamento Online</h3>
+                    <h4>R$40,00</h4>
+                    <p>Agende agora mesmo!</p>
+                    <a href="#form">Agendar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="formulario">
+
+            <div class="form">
+                <img src="/assets/img/logofocus.png" alt="logo">
+                <h1>Agende o seu atendimeto</h1>
+                <p>Preencha o formulário para agendar o seu atendimeto</p>
+            </div>
+
+            <form action="" id="form">
+
+                <fieldset>
+                    <legend>Dados para contato</legend>
+                    <div class="dadosform">
+                        <label for="nome">Nome</label>
+                        <input type="text" name="nome" id="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="dadosform">
+                        <label for="email">E-mail</label>
+                        <input type="email" name="email" id="email" placeholder="Seu E-mail" required>
+                    </div>
+                    <div class="dadosform">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" name="telefone" id="telefone" placeholder="+5531 00000-0000" required>
+                    </div>
+                    <div class="dadosform">
+                        <label for="objetivo">Objetivo</label>
+                        <select name="objetivo" id="objetivo" required>
+                            <option value="treinopersonalizado">Treino personalizado</option>
+                            <option value="nutricao">Nutrição</option>
+                            <option value="acompanhamentoonline">Acompanhamento Online</option>
+                        </select>
+                    </div>
+                    <div class="dadosform">
+                        <label for="mensagem">Mensagem</label>
+                        <input type="text" name="mensagem" id="mensagem" placeholder="Dúvidas/informações">
+                    </div>
+                    <div class="btn">
+                        <button type="submit">Enviar dados</button>
+                    </div>
+
+                </fieldset>
+            </form>
+        </div>
+    </main>
+    <footer>
+        <h4>Nos sigam nas redes sociais</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">TikTok</a>
+    </footer>
+    <script src="/script/script.js"></script>
+</body>
+
+</html>
